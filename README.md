@@ -86,6 +86,16 @@ Después abre `http://localhost:8000` en el navegador.
 | `Espacio` | Hard drop (caída instantánea)     |
 | `P`       | Pausar / reanudar                 |
 
+### Power-ups
+
+Cada pieza nueva tiene un ~8 % de probabilidad de ser especial (se ve con borde blanco e icono, también en NEXT):
+
+- 💣 **Bomba**: destruye un área 3×3.
+- ⚡ **Rayo**: limpia la fila y la columna donde cae.
+- 🎨 **Tinte**: los bloques de su mismo color se vuelven comodines y explotan.
+- ⬇️ **Gravedad**: compacta los huecos del tablero.
+- ❄️ **Congelar**: pausa la caída automática durante 5 s.
+
 ---
 
 ## Cómo funciona
