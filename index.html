@@ -75,6 +75,15 @@
       <div class="overlay-box">
         <p id="overlay-title">GAME OVER</p>
         <p id="overlay-score"></p>
+        <!-- Records: solo visible en game over -->
+        <form id="name-form" class="go-extra hidden" autocomplete="off">
+          <label for="name-input" class="records-new">¡Nuevo record! Tu nombre:</label>
+          <div class="name-row">
+            <input id="name-input" type="text" maxlength="12" placeholder="Nombre" />
+            <button type="submit" id="save-btn">Guardar</button>
+          </div>
+        </form>
+        <div class="go-extra records-block" id="gameover-records"></div>
         <button id="restart-btn">Reiniciar</button>
       </div>
     </div>
@@ -98,6 +107,17 @@
       <p class="menu-hint">Se aplica a la próxima partida</p>
     </div>
   </div>
+
+
+    <!-- Pantalla de inicio con tabla de records -->
+    <div id="start-screen" class="overlay">
+      <div class="overlay-box">
+        <p class="start-title">TETRIS</p>
+        <div class="records-block" id="start-records"></div>
+        <button id="start-btn">Jugar</button>
+        <span class="start-hint">o pulsa Enter</span>
+      </div>
+    </div>
   </div>
 
   <script src="game.js"></script>
