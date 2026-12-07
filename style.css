@@ -218,3 +218,33 @@ kbd {
   font-size: 14px;
 }
 .menu-hint { font-size: 11px; color: #888; }
+
+/* ---- Skins ---- */
+#skin-select {
+  background: #22223a;
+  color: #ccc;
+  border: 1px solid #3a3a5a;
+  border-radius: 4px;
+  padding: 4px 6px;
+  font-size: 12px;
+}
+
+body[data-skin="neon"] { background: #05050a; }
+body[data-skin="neon"] #board,
+body[data-skin="neon"] #next-canvas { border-color: #00f0ff; box-shadow: 0 0 14px rgba(0, 240, 255, 0.5); }
+body[data-skin="neon"] .title,
+body[data-skin="neon"] .value { color: #00f0ff; text-shadow: 0 0 10px #00f0ff; }
+
+body[data-skin="pastel"] { background: #f3e9ff; color: #5b4a6b; }
+body[data-skin="pastel"] #board,
+body[data-skin="pastel"] #next-canvas { border-color: #d8c7ea; border-radius: 10px; box-shadow: 0 4px 20px rgba(150, 120, 190, 0.25); }
+body[data-skin="pastel"] .title,
+body[data-skin="pastel"] .value { color: #9a7bd0; text-shadow: none; }
+body[data-skin="pastel"] .label,
+body[data-skin="pastel"] .controls li { color: #8b7a9b; }
+
+body[data-skin="pixel"] { background: #0a0a12; }
+body[data-skin="pixel"] #board,
+body[data-skin="pixel"] #next-canvas { border: 3px solid #4a5bd0; border-radius: 0; }
+body[data-skin="pixel"] .title,
+body[data-skin="pixel"] .value { color: #f2c230; text-shadow: 2px 2px 0 #a64ac9; }
