@@ -18,7 +18,7 @@ Three files, with `game.js` holding all logic (loaded as a classic script, `'use
 - `style.css` is presentation only.
 - `game.js` uses module-level mutable globals (`board`, `current`, `next`, `score`, `lines`, `level`, `paused`, `gameOver`, `dropInterval`, ...) reset by `init()`. Board is a `ROWS x COLS` grid of 0 or a piece type index 1-7, which indexes both `COLORS` and `PIECES`.
 
-Game flow: `init()` -> `requestAnimationFrame(loop)`. `loop` accumulates delta time and gravity-drops or locks the piece when `dropAccum >= dropInterval`, then calls `draw()`. Locking goes `lockPiece()` -> `merge()` -> `clearLines()` -> `spawn()`; `spawn()` ends the game if the new piece collides immediately. Pause and game over both cancel the animation frame and reuse the same overlay element (`togglePause` / `endGame`); restart is `init()`.
+Game flow: `init()` -> `requestAnimationFrame(loop)`. `loop` accumulates delta time and gravity-drops or locks the piece when `dropAccum >= dropInterval`, then calls `draw()`. Locking goes `lockPiece()` -> `merge()` -> `clearLines()` -> `spawn()`; `spawn()` ends the game if the new piece collides immediately. Pause and game over both cancel the animation frame; game over uses `#overlay` (`endGame`), pause uses `#pause-menu` (`togglePause`, `pauseMenuKey`); restart is `init()`. Starting level lives in `localStorage['tetris.startLevel']` (`startLevel`, applied by `init()`; level = `max(startLevel, floor(lines/10)+1)`). While paused, game keys are blocked, and input is ignored for 150 ms after resume/init (`inputBlockUntil`).
 
 Details worth knowing:
 - `collide(shape, ox, oy)` is the single collision primitive, also used by ghost-piece computation, rotation kicks (offsets `[0,-1,1,-2,2]`, horizontal only) and movement.

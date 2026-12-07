@@ -164,3 +164,57 @@ kbd {
 #restart-btn:hover {
   background: #9bbdff;
 }
+
+/* ---- Pause menu ---- */
+.pause-box { gap: 10px; }
+.pause-title {
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: 4px;
+  color: #e57373;
+}
+.menu-btn {
+  width: 180px;
+  background: #7aa2f7;
+  color: #0f0f17;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 0;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  letter-spacing: 1px;
+}
+.menu-btn:hover { background: #9bbdff; }
+.menu-btn:focus-visible, #start-level:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+}
+.controls-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 13px;
+  color: #ccc;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.controls-list.hidden { display: none; }
+.start-level {
+  font-size: 14px;
+  color: #ccc;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+#start-level {
+  background: #1a1a2e;
+  color: #fff;
+  border: 1px solid #3a3a5a;
+  border-radius: 4px;
+  padding: 4px 8px;
+  font-size: 14px;
+}
+.menu-hint { font-size: 11px; color: #888; }
