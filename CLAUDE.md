@@ -24,5 +24,6 @@ Details worth knowing:
 - `collide(shape, ox, oy)` is the single collision primitive, also used by ghost-piece computation, rotation kicks (offsets `[0,-1,1,-2,2]`, horizontal only) and movement.
 - Scoring: line clears use `LINE_SCORES[n] * level`; soft drop gives +1 per cell and hard drop +2 per cell. Level = `floor(lines/10)+1`; `dropInterval = max(100, 1000 - (level-1)*90)` ms.
 - Pieces are random per spawn (no 7-bag). Rotation is clockwise only.
+- Skins: `SKINS` ({retro, neon, pastel, pixel}) each hold `colors`, `bg`, `grid`, `drawBlock(ctx, x, y, color, size)`. `applySkin()` swaps the global `COLORS`, sets `body[data-skin]`, saves `localStorage['tetris.skin']` and redraws. The top-level `drawBlock` delegates to the active skin (alpha via save/restore; index 8 gets a rainbow gradient). Canvases paint their own bg each frame.
 - Keyboard handling is one `keydown` listener using `e.code`.
 - Power-ups: `randomPiece()` sets `power` (~8%, key of `POWERUPS`); `lockPiece()` calls `applyPowerUp()` after `merge()`. Board value 8 (`WILD`) is the Tinte wildcard, removed by `finishTint()` after `tintTimer`. `freezeTimer` stops gravity accumulation in `loop` (pause freezes timers since they only tick in `loop`).

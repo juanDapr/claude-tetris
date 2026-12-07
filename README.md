@@ -96,6 +96,10 @@ Cada pieza nueva tiene un ~8 % de probabilidad de ser especial (se ve con borde 
 - ⬇️ **Gravedad**: compacta los huecos del tablero.
 - ❄️ **Congelar**: pausa la caída automática durante 5 s.
 
+### Temas visuales
+
+El selector **TEMA** del panel lateral cambia el aspecto sin recargar: Retro, Neón, Pastel y Pixel art. La elección se guarda en `localStorage` (`tetris.skin`).
+
 ---
 
 ## Cómo funciona
