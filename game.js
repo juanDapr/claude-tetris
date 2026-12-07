@@ -5,6 +5,7 @@ const ROWS = 20;
 const BLOCK = 30;
 
 // ---- Skins (temas visuales) ----
+// Nota: `color` en drawBlock es un string (WILD: hsl animado); no asumir hex.
 // Cada skin: colors[] (indices 1-7, 8 = comodin WILD), bg, grid, drawBlock(ctx, x, y, color, size) con x,y en celdas.
 const SKIN_KEY = 'tetris.skin';
 
@@ -485,6 +486,10 @@ function init() {
 }
 
 document.addEventListener('keydown', e => {
+  // Skins: evitar que las teclas de juego cambien el <select> si tiene foco
+  if (e.target && e.target.tagName === 'SELECT') {
+    if (/^(Arrow|Space|KeyX|KeyP)/.test(e.code)) { e.preventDefault(); e.target.blur(); }
+  }
   if (e.code === 'KeyP') { togglePause(); return; }
   if (paused || gameOver) return;
   switch (e.code) {
