@@ -96,6 +96,10 @@ Cada pieza nueva tiene un ~8 % de probabilidad de ser especial (se ve con borde 
 - ⬇️ **Gravedad**: compacta los huecos del tablero.
 - ❄️ **Congelar**: pausa la caída automática durante 5 s.
 
+### Records
+
+Al abrir el juego aparece una pantalla de inicio con el Top 5 local, el mejor combo y las líneas máximas; el juego empieza al pulsar **Jugar**. Si al terminar la partida tu puntuación entra en el Top 5, podrás escribir tu nombre (máx. 12 caracteres) y se resalta tu entrada. Los datos se guardan en `localStorage` (clave `tetris.records`) y puedes borrarlos con **Borrar records**.
+
 ---
 
 ## Cómo funciona
