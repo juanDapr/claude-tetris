@@ -83,7 +83,12 @@ jobs:
                - Área (uno o más): gameplay, ui, controls, scoring, performance
                - Prioridad (exactamente uno): priority:alta, priority:media, priority:baja
 
-            2. `triage-output/diagnosis.md` — diagnóstico en español, en Markdown, con estas secciones:
+            2. `triage-output/diagnosis.md` — diagnóstico en español, escrito en Markdown compatible con
+               GitHub (GitHub Flavored Markdown), porque se publicará tal cual como comentario del issue.
+               Usa encabezados `##`, listas con `-` o numeradas, `**negritas**`, `código en línea` entre
+               backticks, bloques de código con triple backtick indicando el lenguaje (```js, ```diff),
+               y tablas o listas de tareas (`- [ ]`) cuando ayuden. No uses HTML ni encabezado `#` de
+               nivel 1, y cierra siempre los bloques de código. Estas son las secciones:
                ## Resumen
                ## Tipo y prioridad (justificación)
                ## Componentes afectados
